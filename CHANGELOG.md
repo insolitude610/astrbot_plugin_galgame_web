@@ -1,5 +1,12 @@
 # 变更记录
 
+## v0.8.7
+
+**元数据：声明最低 AstrBot 版本，并把插件身份统一到 `insolitude610`**
+
+- 新增 `astrbot_version: ">=4.28.0,<5"`。此前没有声明，任何 AstrBot 版本都会被允许安装；下限取仓库内有记录的最低兼容版本（`/reset`、`/new` 行为按 4.28 核对，WebChat 载荷按 4.29 核对），上界挡住尚未验证的 5.x。
+- `metadata.yaml` 的 `author` 由 `solitude` 改为 `insolitude610`，与 GitHub 仓库归属以及 Cloud 记录的 `publisher_namespace` 一致；`plugin_id` 变为 `insolitude610/astrbot_plugin_galgame_web`。AstrBot 4.30.4 起的插件依赖声明与插件间服务调用都以 `author/name` 为键。
+
 ## v0.8.6
 
 **修复 Issue #2：独立 WebUI 登录 403 与思考内容泄漏**
